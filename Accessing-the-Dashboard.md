@@ -12,8 +12,9 @@ Next, we can use the the following credentials for our first login:
 * Password: `admin`
 
 After logging in, you will be able to access the OpenNMS Dashboard. Additionally it is recommended to change the default password.
-* Additional Documentation: [Here]( https://docs.opennms.com/horizon/32/deployment/core/getting-started.html#ga-data-choices)
 
 ![image](https://github.com/ItsMmmike/SYS-265-Westman-Team_Group-Project-1/assets/113321364/4887747c-ee31-4f9e-9978-19fa3b5d1318)
 
 > Figure 2: Screenshot of the OpenNMS Dashboard.
+
+* Additional Documentation: [Here]( https://docs.opennms.com/horizon/32/deployment/core/getting-started.html#ga-data-choices)
