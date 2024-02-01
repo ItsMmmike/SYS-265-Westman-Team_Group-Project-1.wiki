@@ -1,6 +1,5 @@
 ## Accessing the OpenNMS Web-Console/Dashboard
-
-> **Pre-Req: Make sure that you OpenNMS core server is configured + running before logging into the Web Console
+* **Pre-Req: Make sure that you OpenNMS core server is configured + running before logging into the Web Console
 
 On a Workstation web browser, navigate to the following URL: `http://<IP/Hostname_of_your_Core_Server>:8980/opennms`
 
