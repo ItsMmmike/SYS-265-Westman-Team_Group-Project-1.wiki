@@ -11,7 +11,7 @@ Next, we can use the the following credentials for our first login:
 * Username: `admin`
 * Password: `admin`
 
-After logging in, you will be able to access the OpenNMS Dashboard. Additionally it is recommended to change the default password.
+After logging in, you will be able to access the OpenNMS Dashboard. *Additionally it is recommended to change the default password.
 
 ![image](https://github.com/ItsMmmike/SYS-265-Westman-Team_Group-Project-1/assets/113321364/4887747c-ee31-4f9e-9978-19fa3b5d1318)
 
