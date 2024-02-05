@@ -7,16 +7,13 @@ Prerequisites: Any nodes you add have to have an SNMP agent installed on them ot
 After the initial setup and familiarization with OpenNMS, you will want to be able to add nodes on your network to be able to monitor them. In order to do this, start by adding a Requisition under which to put your devices, such as "SYS-265." Do this under the settings in the upper right hand corner of the page (you may need to adjust the size of the page to 90% to be able to see this button in the first place), then "Manage Provisioning Requisitions" and "Add Requisition"
 
 ![image](https://github.com/ItsMmmike/SYS-265-Westman-Team_Group-Project-1/assets/122904467/ea7c7703-16e8-4447-a307-f3334a958e7c)
-
-The settings and plus buttons
+> The settings and plus buttons
 
 ![image](https://github.com/ItsMmmike/SYS-265-Westman-Team_Group-Project-1/assets/122904467/71745df3-6d85-46c3-8439-7c3e9a76c673)
-
-The settings page
+> The settings page
 
 ![image](https://github.com/ItsMmmike/SYS-265-Westman-Team_Group-Project-1/assets/122904467/d13f1abf-59ac-4e26-8063-263789d8cb8f)
-
-Requisitions page
+> Requisitions page
 
 ### Nodes
 
