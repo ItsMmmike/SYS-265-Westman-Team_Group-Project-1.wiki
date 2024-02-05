@@ -1,6 +1,6 @@
 ## Adding Requisitions and Nodes
 
-Prerequisites: Any nodes you add have to have an SNMP agent installed on them otherwise they will not be able to send SNMP information to the network monitor
+> Prerequisites: Any nodes you add have to have an SNMP agent installed on them otherwise they will not be able to send SNMP information to the network monitor
 
 ### Requisitions
 
