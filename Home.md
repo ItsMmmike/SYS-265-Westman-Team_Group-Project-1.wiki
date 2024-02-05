@@ -9,3 +9,4 @@ For this group project, our team decided to research how to implement the OpenNM
 ### Table of Contents:
 * [[How to Install]]
 * [[Accessing the Dashboard]]
+* [[How to Use]]
