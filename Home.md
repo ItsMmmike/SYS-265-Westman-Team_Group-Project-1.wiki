@@ -10,3 +10,4 @@ For this group project, our team decided to research how to implement the OpenNM
 * [[How to Install]]
 * [[Accessing the Dashboard]]
 * [[How to Use]]
+* [[Configuring Storage Thresholding]]
