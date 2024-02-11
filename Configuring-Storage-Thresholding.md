@@ -5,7 +5,7 @@
 > * In the OpenNMS dashboard, we can check this by: Selecting `“Reports”` > `“Resource Graphs”` > `Select Resource Node` (ex. Web01) > Verify that you system has the following Node Resource Available `“Storage (SNMP MIB-2 Host Resources)”`
 
 ### Configure Thresholds:
-To Configure Thresholds: Select `“Configure OpenNMS”` in the top right corner of your dashboard (should be an icon with 3 gears) > Scroll down to `“Performance Measurement”` and select `“Configure Thresholds”` > Edit `“hrstorage”` configuration > `add or modify the Threshold configs` to suit your environment > Lastly go back to `“Threshold Groups”` and click `“Reload Threshold Configuration”` to apply our changes. Additional documentation can be found [here](https://docs.opennms.com/horizon/30/operation/thresholds/create-thresh.html).
+To Configure Thresholds: Select `“Configure OpenNMS”` in the top right corner of your dashboard (should be an icon with 3 gears) > Scroll down to `“Performance Measurement”` and select `“Configure Thresholds”` > Edit `“hrstorage”` configuration > `add or modify the Threshold configs` to suit your environment > Lastly go back to `“Threshold Groups”` and click `“Reload Threshold Configuration”` to apply our changes. Additional information can be found [here](https://docs.opennms.com/horizon/30/operation/thresholds/create-thresh.html).
 
 ### Testing our new Threshold:
 In order to test if the threshold monitoring works, I copied files (ex. iso files) onto the network monitored system using the [SCP command](https://phoenixnap.com/kb/linux-scp-command). If configured correctly, we should receive a “Threshold Exceeded” alarm in our OpenNMS Dashboard with more detailed information in the node’s alarm event viewer as shown below.
